@@ -1,2 +1,2 @@
-new feature
-conflict2
+conflict 1
+
